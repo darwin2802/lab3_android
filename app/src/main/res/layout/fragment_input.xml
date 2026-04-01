@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/et_dish_name"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:hint="Введіть назву посуду"
+        android:background="@android:drawable/edit_text"
+        android:padding="10dp" />
+
+    <Spinner android:id="@+id/spinner_dishes" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="10dp" />
+    <Spinner android:id="@+id/spinner_prices" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="10dp" />
+
+    <CheckBox
+        android:id="@+id/cb_manufacturer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Відомий виробник (+20%)"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/btn_ok"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="OK"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#6200EE" />
+
+    <Button
+        android:id="@+id/btn_open_history"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Відкрити історію"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#03DAC5" />
+
+</LinearLayout>
